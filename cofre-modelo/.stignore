@@ -1,0 +1,9 @@
+// Optional local sync exclusions; do not sync clinical or personal vaults.
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins
+.trash
+*.pem
+*.key
+*.crt
+.env*

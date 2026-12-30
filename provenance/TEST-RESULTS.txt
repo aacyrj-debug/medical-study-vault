@@ -1,0 +1,15 @@
+test_bad_json (test_validator.ValidatorTest.test_bad_json) ... ok
+test_blank_link (test_validator.ValidatorTest.test_blank_link) ... ok
+test_broken_link (test_validator.ValidatorTest.test_broken_link) ... ok
+test_duplicate_json (test_validator.ValidatorTest.test_duplicate_json) ... ok
+test_missing_marker (test_validator.ValidatorTest.test_missing_marker) ... ok
+test_missing_theme (test_validator.ValidatorTest.test_missing_theme) ... ok
+test_plugin (test_validator.ValidatorTest.test_plugin) ... ok
+test_symlink (test_validator.ValidatorTest.test_symlink) ... ok
+test_sync_enabled (test_validator.ValidatorTest.test_sync_enabled) ... ok
+test_valid (test_validator.ValidatorTest.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.037s
+
+OK

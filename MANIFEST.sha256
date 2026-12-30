@@ -1,0 +1,51 @@
+c7e0bef6fbf778a4975aa6d9ee693bcc0b6db0f31d6947b5a610b29aa4594257  LICENSE
+bce9672383d0bd320431991693718cd981c6da9f4d87e4f6440d377270eb672c  LICENSE-SCOPE.md
+6558f3a6d47d896b1f9b01fe4649b39e8e747a21aeba2a34fd4d56d1333e19da  LICENSE-TEMPLATES.md
+534e1b5247df6b5d5d6ba835613e65097c18e81b20de2cd427b7d908edb6e3d4  MANUAL-SETUP.txt
+2217f89800f46d3af9b3e7c88db4186a9cfa42812aa5bb6adcaa69152b511aa5  README.md
+fa9d944dfcfa905cf91d2fab83a04eb40779024ff681f9f1c40b47c149b5a864  README.pt-BR.md
+75177dea400defe4b5339168134263055f363e0594cda386c1419b8dbef4c616  cofre-modelo/.gitignore
+9978f555d3655361579f9c79a9b9217c72d0dc4fc812b166fc4bd1f7e9dcbf06  cofre-modelo/.obsidian/app.json
+b9e43525aabf5566de8225175f6a8e54382d3e660d6ef7dbb3f6aa21163c6689  cofre-modelo/.obsidian/appearance.json
+37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570  cofre-modelo/.obsidian/community-plugins.json
+d71fc6a0ef952d3bb238dcf4672ed4ed87fbf46e3883008db86bf4d43a6345ac  cofre-modelo/.obsidian/core-plugins.json
+bac13820cc1bf170b22b207e31e4177f5732e799f509307bf6132863891afb78  cofre-modelo/.obsidian/daily-notes.json
+e30b7ff834b16f92f5615348c8629761a8687213778f1c9d43004f9acdd51075  cofre-modelo/.obsidian/graph.json
+1a49963eaceb6acf98fb03407e98e8b3fc0e5d43994935ee3bcea212820ba685  cofre-modelo/.obsidian/templates.json
+94e08a0dfd762d2b13be5cea68499138e15023794d690f6e107d440d14258802  cofre-modelo/.stignore
+1423f7b294713e432da2bad9cfe0888c679dc205e64b1792626acf38df38d539  cofre-modelo/00 Inbox/Sobre esta pasta.md
+3c43d34eaa70fd0a2d4063986707604b07a2098b0fbc8bb0c0cd84909a08d732  cofre-modelo/01 Prova de titulo/Banco de questoes.md
+5fc4c662eec80e4a6c8c17dee4ac28a0aebec30184523bfdf7f6a112cc9c68bf  cofre-modelo/01 Prova de titulo/Caderno de Erros.md
+3cb0340ff4c0e154034f761a013892269b1de9ac5f2aa86a5c4b8a6a02d8e00a  cofre-modelo/01 Prova de titulo/Modelo de flashcard.md
+259826f319bb0083de0fd7e9ef48ac7f5e76e9597b86981820acd4429d4384a4  cofre-modelo/01 Prova de titulo/Plano de estudo.md
+335a3645fc1d5cf922073f32a12d4552b7c2653add7421895804534b3f57c9e7  cofre-modelo/01 Prova de titulo/temas/01 Atencao primaria e principios da MFC/Sobre este tema.md
+5e66b1e84bc621798d62f6e0e4bfbaa5f5e9231ad6dfbed58f48b98d8b181c5b  cofre-modelo/01 Prova de titulo/temas/02 Saude da crianca/Sobre este tema.md
+cd35ddcc193ad16ddd88affae3531fe982b35e60e276e824563f89a6dabe778c  cofre-modelo/01 Prova de titulo/temas/03 Saude do adolescente/Sobre este tema.md
+9556ad2bbff960046a5ff2e1ab05f62e11e529b51ed5dfd5fa4b6b56f2946117  cofre-modelo/01 Prova de titulo/temas/04 Saude da mulher e pre-natal/Sobre este tema.md
+8ddee630749463f87e9b39447d42cba3051dbc5d2782a3b9692a9a794b2d6574  cofre-modelo/01 Prova de titulo/temas/05 Saude do homem/Sobre este tema.md
+bb58c0b87fa0426e9c5e721de7c18368ed0683e7bb15a436fc74ece5324e1528  cofre-modelo/01 Prova de titulo/temas/06 Saude do adulto e cronicos/Sobre este tema.md
+5c8ec4a07374544c1875cf6ed73e52315e9845bb37bbf0cf43f455e64d01f369  cofre-modelo/01 Prova de titulo/temas/07 Saude do idoso/Sobre este tema.md
+e79d8ba46468d6b26c04a1bdac0769ca56b22989fea05313fa3b5e8e226ec176  cofre-modelo/01 Prova de titulo/temas/08 Saude mental/Sobre este tema.md
+dca6592a814fc1fc19c7df86ecdb566883ded15ed0fd6d170a1f1a532667923e  cofre-modelo/01 Prova de titulo/temas/09 Infectologia e imunizacoes/Sobre este tema.md
+70b2e64e3448b93664c79bc5cfca94fadcc94943971d9e283c19dfd2450cbf46  cofre-modelo/01 Prova de titulo/temas/10 Urgencias na APS/Sobre este tema.md
+39f71f8a10a897f7ce5467dce57851bd8760f4ad3250153aa6e321a24f987982  cofre-modelo/01 Prova de titulo/temas/11 Saude coletiva epidemiologia e indicadores/Sobre este tema.md
+2eed3320dada1f4d740afc155fce67d56a127ed8ca506353844174d505d45a4b  cofre-modelo/01 Prova de titulo/temas/12 Procedimentos na APS/Sobre este tema.md
+79c5643f522269af7bff1a50322bd6bf738dee146f590cf5d2df14c03c12b67c  cofre-modelo/01 Prova de titulo/temas/13 Etica comunicacao e relacao medico-paciente/Sobre este tema.md
+e499dc063f28483dd87f537f69a6226070dc07fb0c491836680d911357e42bfd  cofre-modelo/02 Concurso/Cronograma reverso.md
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cofre-modelo/02 Concurso/temas/.gitkeep
+c9be38829fe2612eb992d4a6c6eaf6add7088cd910a859016c966b4bbd312701  cofre-modelo/03 Protocolos rapidos/Indice de Protocolos Rapidos.md
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cofre-modelo/04 Projetos/.gitkeep
+b52a354deb0bcd91ff0677a4cbcbd2b0c8ad890e4d8efc4d0c02e89087e33d45  cofre-modelo/05 Templates/Erro de questao.md
+21cadb748031ce5939e6f01bba7d855eb23c18d61b93ce3fdbea2163b0ca5aac  cofre-modelo/05 Templates/Nota de estudo.md
+bd0b9a13b0ad4b9d68c8da3d12edfeb188a32aeb8f7ed1bdfd8dfcc8e4fcbbc2  cofre-modelo/05 Templates/Nota diaria.md
+606a862f065527c8f3abc10fe8b4802875b8b6041ab9c58d968d3968cc0e2503  cofre-modelo/05 Templates/Projeto.md
+9c97378851ac10a0eb79c2a6587354b9ffa4375f5ad13fc5b34462208ff251c3  cofre-modelo/05 Templates/Protocolo rapido.md
+5bce2011495fac24c35ce942895e04701930a545dd7ea2a523b55510bf1d1627  cofre-modelo/05 Templates/Revisao semanal.md
+14c82446f08582d9baf3ef269777cd905e9c950d74c035a19b8e0d8bd1220702  cofre-modelo/AGENTS.md
+1591298a0f0aafc06f63d29c8663b096b5630a26f20519b23a131c7280c3dc71  cofre-modelo/Comece aqui.md
+b9a9024d6378710f856cdb89bb3de12b0f89c3aee32e64d6e69431314c2776b2  provenance/REVIEW.md
+4d44476a83fbe7189bd23ac138e5f13b8f83a0193dbf033568e8669be3c9919f  provenance/TEST-RESULTS.txt
+c27c1281e4a8ca27b4869d266c315225bbef71ff29efb9bcfbfd82e7e22e3391  provenance/VALIDATION.json
+a9ba45d4c0a91bbc06eade621beadf21d13fe8bd0e4c504bf203c152e4d68f80  provenance/source-map.json
+403dfcfe8b766b98b95494ab58a9dbf82d0bf7ef5bb8e11d30689bc5d1b506ef  tests/test_validator.py
+cc4fc754222abe222085fc72f379ca8d050f95e1475286d0495359de0828df78  validate_vault.py

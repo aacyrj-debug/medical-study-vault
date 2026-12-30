@@ -1,0 +1,3 @@
+Manual setup only. Download Obsidian at https://obsidian.md/download.
+Open the extracted cofre-modelo folder as a new vault, not an existing real vault.
+Do not add patient or identifying data. Consult the README. No install commands are included.
